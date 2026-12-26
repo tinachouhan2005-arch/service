@@ -1,0 +1,39 @@
+.form-control:disabled{
+    background-color: transparent;
+    border-color: transparent;
+}
+
+// .form-control:disabled,.form-control[readonly]{
+//     background-color:transparent;
+//     opacity: 1;
+//     border:transparent;
+// }
+
+
+.form-group{
+    position: relative;
+    &.checkInDate::before{
+        content: '';
+        height: 12px;
+        width:12px;
+        border-radius: 50%;
+        background-color: green;
+        position: absolute;
+        top:14px;
+    }
+}
+
+
+.form-group{
+    position: relative;
+
+    &.nocheckInDate::before{
+        content: '';
+        height: 12px;
+        width:12px;
+        border-radius: 50%;
+        border-color: red;
+        position:absolute;
+        top:14px;
+    }
+}

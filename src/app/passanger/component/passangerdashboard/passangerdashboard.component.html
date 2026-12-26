@@ -1,0 +1,35 @@
+<h1 class="bg-info text-dark text-center p-2">Passanger</h1>
+
+<!-- Passengers Count -->
+<div class="container">
+    <div class="row">
+        <div class="col-md-12 mt-4">
+            <app-passanger-count-component [totalCount]="passArr.length"
+    [checkinCount]="checkArr.length"></app-passanger-count-component>
+        </div>
+    </div>
+</div>
+
+<!-- Passengers list -->
+<div class="container">
+    <div class="row">
+        <div class="col-md-12 mt-4">
+            <ul class="list-group">
+                <li class="list-group-item" *ngFor="let pass of passArr">
+                    {{pass.fullname}}
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- Passengers Card -->
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-12 mb-4" *ngFor="let pass of passArr">
+            <app-passanger-card-component [passObj]="pass"
+                (emitRemovePass)="getRemovePass($event)"></app-passanger-card-component>
+
+        </div>
+    </div>
+</div>
